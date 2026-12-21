@@ -6,10 +6,19 @@
 
 A grandpa reports his daily exercise to the doctor with complete sincerity, and only the family gets the part he left out. The comedy sits in the gap between the impressive number and the small, familiar confusion behind it.
 
+## Why it lands
+
+He is not lying to the doctor, and that is the charm of it. The five miles
+are real, the pride is real, and only the route is embarrassing. The line
+lets grandpa keep his dignity in the first half and quietly spend it in the
+second, which is exactly how a good family story gets told at the table.
+
 ## Run
 
 ```sh
 python3 main.py
 ```
 
-This writes the one-line entry to `/output/entry.txt`.
+This writes the one-line entry to `/output/entry.txt`. To verify, print
+the file afterwards: it holds exactly one line, the entry itself, with no
+heading or decoration around it.
